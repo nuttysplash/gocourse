@@ -1,0 +1,24 @@
+package main
+
+import "fmt"
+
+var middleName = "Imp"
+
+func main() {
+	// var age int
+	// var name string = "Jon"
+	// var surname = "Snow"
+
+	// count := 10
+	// lastName := "Snow"
+
+	// This is a single-line comment
+	
+	// -- Scope
+	fmt.Println(middleName)
+}
+
+func printName() {
+	firstName := "Tyrion"
+	fmt.Println(firstName)
+}
